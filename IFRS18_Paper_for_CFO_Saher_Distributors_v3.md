@@ -138,7 +138,7 @@ An MPM is an "adjusted" **profit subtotal** used in public communications to con
 - investor presentations;
 - PSX announcements.
 
-**Adjusted profit after tax is an MPM.** From the Q1 FY2028 interim onwards, one audited note must disclose:
+**Adjusted profit after tax is an MPM.** From the Q1 FY2028 interim onwards, one note must disclose the following. It is audited in the annual report and reviewed at the half year; the quarterly accounts are unaudited.
 1. a description, and why management considers it useful;
 2. how it is calculated;
 3. a reconciliation to **profit for the year**;
@@ -190,7 +190,8 @@ Illustrative effect on cover (actual EBITDA 2,145 today; finance costs 480 [I]; 
 |---|---:|---:|---:|---:|
 | **Today (IAS 1)** | 2,145 | 480 | **4.47x** | 225 |
 | **Frozen GAAP**: tested as if IAS 1 still applied | 2,145 | 480 | **4.47x** | 225, but dual reporting needed |
-| **Built up from PBT** (PBT + finance costs + D&A) | 2,145 | 480 | **4.47x** | 225 |
+| **Built up from PBT** (PBT + finance costs + D&A); finance costs = borrowings and leases | 2,145 | 480 | **4.47x** | 225 |
+| **Built up from PBT**; finance costs = whole financing category | 2,165 | 500 | **4.33x** | 165 |
 | **"Reported operating profit + D&A"**; finance costs = borrowings and leases | 2,090 | 480 | **4.35x** | 170 |
 | **"Reported operating profit + D&A"**; finance costs = whole financing category | 2,090 | 500 | **4.18x** | 90 |
 
